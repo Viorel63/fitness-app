@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "FitApp",
+    "slug": "fitness-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourname.fitapp"
+    },
+    "android": {
+      "package": "com.yourname.fitapp"
+    }
+  }
+}
